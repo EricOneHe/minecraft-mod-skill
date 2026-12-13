@@ -1,0 +1,7 @@
+interface:
+  display_name: "Minecraft Mod Skill"
+  short_description: "Create Java mods for your Minecraft version and mod loader"
+  default_prompt: "Use $minecraft-mod-skill to help me create a Minecraft Java Edition mod"
+
+policy:
+  allow_implicit_invocation: true
